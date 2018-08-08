@@ -6,8 +6,10 @@ Install Anaconda
 "https://docs.anaconda.com/anaconda/install/linux":https://docs.anaconda.com/anaconda/install/linux
 $ bash ~/Downloads/Anaconda3-5.2.0-Linux-x86_64.sh
 
-Eigen3ToPython
-SpaceVecAlg
+Eigen3ToPython    : Python lib name : eigen 
+~/src/Eigen3ToPython$ pip install .
+SpaceVecAlg        : Python lib name : sva
+~/src/SpaceVecAlg/binding/python$ pip install .
 RBDyn
 Install :
 mayavi2
