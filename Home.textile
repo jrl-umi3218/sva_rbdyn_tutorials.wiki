@@ -11,11 +11,20 @@ Eigen3ToPython    : Python lib name : eigen
 SpaceVecAlg        : Python lib name : sva
 ~/src/SpaceVecAlg/binding/python$ pip install .
 RBDyn
+~/src/RBDyn/binding/python$ pip install .
 Install :
 mayavi2
 "https://docs.enthought.com/mayavi/mayavi/installation.html":https://docs.enthought.com/mayavi/mayavi/installation.html
 $ pip install mayavi
 $ pip install PyQt5
+
+Fix: ModuleNotFoundError: No module named 'multibody' in SpaceVecAlg.ipynb
+# %gui wx
+from IPython.display import Image
+from tvtk.tools import ivtk
+import sys
+sys.path.append("graph")
+from graph import Axis
 
 Issues: 
 from graph import Axis
