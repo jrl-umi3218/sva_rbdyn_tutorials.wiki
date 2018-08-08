@@ -1,7 +1,10 @@
 Welcome to the sva_rbdyn_tutorials wiki!
 To execute those IPython notebook you must have:
+Install:
+'IPython (test with the version 3)'
+Install Anaconda 
+"https://docs.anaconda.com/anaconda/install/linux":https://docs.anaconda.com/anaconda/install/linux
 
-IPython (test with the version 3)
 Eigen3ToPython
 SpaceVecAlg
 RBDyn
