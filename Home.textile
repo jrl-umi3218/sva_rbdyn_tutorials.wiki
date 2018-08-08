@@ -7,7 +7,7 @@ SpaceVecAlg
 RBDyn
 Install :
 mayavi2
-https://docs.enthought.com/mayavi/mayavi/installation.html
+"https://docs.enthought.com/mayavi/mayavi/installation.html":https://docs.enthought.com/mayavi/mayavi/installation.html
 $ pip install mayavi
 $ pip install PyQt5
 
