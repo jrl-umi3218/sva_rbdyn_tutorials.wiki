@@ -27,6 +27,14 @@ sys.path.append("graph")
 from graph import Axis
 
 Issues: 
+Can not run on jupiter note book, anaconda because it use python 3.6 
 from graph import Axis
 import eigen3 as e
 Could not find the module
+
+Fixed:
+Run ok with ipython on command 
+ Run Python 2.7.12 (default, Dec  4 2017, 14:50:18) 
+IPython 2.4.1 -- An enhanced Interactive Python.
+
+Need update some library name
